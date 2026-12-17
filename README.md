@@ -4,9 +4,9 @@ by Oz Shy
 
 ------------------------------------------
 
-*** R-code for drawing all figures and numerical simulations: random_tariff_2025_mm_dd.R ***
+*** R-code for drawing all figures and numerical simulations: random_tariff_2026_mm_dd.R ***
 
-Run the entire code first (don't forget to change the working directory).
+Run the entire code first. Then, if you are using RStudio, you an jump to the relevant figure by clicking the link on the bottom-left corner of the editor.
 
 ------------------------------------------
 
